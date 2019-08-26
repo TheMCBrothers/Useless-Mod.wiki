@@ -2,9 +2,9 @@ How to start in useless mod:
 
 There are two sections:
 - Technical
- 1. Find Useless Ore and Super Useless Ore
- 2. Make a regular crusher
+  1. Find Useless Ore and Super Useless Ore
+  2. Make a regular crusher
 - Natural
- 1. Find useless biome
- 2. Get useless wheat seeds and/or coffee seeds
- 3. 
+  1. Find useless biome
+  2. Get useless wheat seeds and/or coffee seeds
+  3. Make nice food :)
