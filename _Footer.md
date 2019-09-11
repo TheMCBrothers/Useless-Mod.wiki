@@ -1,1 +1,1 @@
-Copyright &copy; 2019 TheMCBrothers
+Not 100% finished! Still in progress
