@@ -1,4 +1,6 @@
-* [Home](/)
-* [Getting Started](getting-started)
-* Blocks
-  - [Light Switch](blocks/light-switch)
+#### [Home](/)
+#### [Getting Started](getting-started)
+* [Crafting Recipes](crafting-recipes)
+* [Machine Recipes](machine-recipes)
+* [Blocks](blocks)
+* [Items](items)
