@@ -13,6 +13,12 @@ An electric version of the vanilla furnace
 ### Compressor
 Can form ingots into plates
 
+### Magma Crucible
+Produces liquids from certain blocks
+
+### Charger
+Charges items with energy capability
+
 ### Glowstone Generator
 Generates power from glowstone dust or glowstone blocks
 
