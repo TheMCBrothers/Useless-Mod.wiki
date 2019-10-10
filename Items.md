@@ -8,7 +8,10 @@ For example shift-right-click on a machine and you will see.
 Crafting item for all the machine upgrades.
 
 ### Speed Upgrade
-As the name says, the Speed Upgrade increases the processing time of a machine.
+As the name says, the Speed Upgrade increases the processing speed of a machine.
+
+### Tier Upgrades (coming in 1.14.4-2.2.6)
+Tier up your machines! Increases speed and energy capacity
 
 ### Hammer
 The "wrench" of this mod. Can control energy cables
