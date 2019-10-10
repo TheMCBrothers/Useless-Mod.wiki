@@ -16,11 +16,14 @@ Can form ingots into plates
 ### Magma Crucible
 Produces liquids from certain blocks
 
-### Charger
+### Charger (coming in 1.14.4-2.2.6)
 Charges items with energy capability
 
 ### Glowstone Generator
-Generates power from glowstone dust or glowstone blocks
+Generates forge eergy from glowstone dust or glowstone blocks
+
+### Lava Generator
+Generates forge energy from lava
 
 ### Coffee Machine
 A machine that makes coffee for you.  
@@ -35,3 +38,7 @@ To reset the switch: Sneak + right click
 Same as light switch.  
 Just as a full block.  
 Power with redstone to "turn on"
+
+### Fluid Tank
+Can store a liquid. Default capacity: 10 buckets (can be changed in config)  
+Rendering is very bad! :/
