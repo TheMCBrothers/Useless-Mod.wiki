@@ -16,7 +16,9 @@ Can form ingots into plates
 ### Magma Crucible
 Produces liquids from certain blocks
 
-### Charger (coming in 1.14.4-2.2.6)
+### Charger
+> Coming in 1.14.4-2.2.6  
+
 Charges items with energy capability
 
 ### Glowstone Generator
@@ -42,3 +44,11 @@ Power with redstone to "turn on"
 ### Fluid Tank
 Can store a liquid. Default capacity: 10 buckets (can be changed in config)  
 Rendering is very bad! :/
+
+### Energy Cable
+Can transfer forge energy between blocks
+
+### Fluid Pipe
+> Coming in 1.14.4-2.2.6  
+
+Can transfer fluids between blocks
