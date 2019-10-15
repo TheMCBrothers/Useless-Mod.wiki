@@ -31,6 +31,10 @@ Generates forge energy from lava
 A machine that makes coffee for you.  
 Needs water, coffee beans and a last ingredient
 
+### Power Control Block
+Transfers energy only if it is powered with redstone.  
+Sides are configurable with the hammer.
+
 ### Light Switch
 The light switch can turn on/off lamps or lanterns  
 Right click any lamp or lantern to add it to the light switch  
@@ -46,9 +50,11 @@ Can store a liquid. Default capacity: 10 buckets (can be changed in config)
 Rendering is very bad! :/
 
 ### Energy Cable
-Can transfer forge energy between blocks
+Can transfer forge energy between blocks.  
+Connections are configurable with the hammer.
 
 ### Fluid Pipe
 > Coming in 1.14.4-2.2.6  
 
-Can transfer fluids between blocks
+Can transfer fluids between blocks.  
+Connections are configurable with the hammer.
