@@ -18,3 +18,8 @@ The "wrench" of this mod. Can control energy cables
 
 ### Electric Tools
 A energy variant of the normal tools.
+
+### Fluid Canister
+An alternative to the regular bucket.  
+Can hold 1000mb.  
+Implemented FluidHandlerItem-Capability
