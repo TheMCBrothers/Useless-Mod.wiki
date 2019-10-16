@@ -17,8 +17,6 @@ Can form ingots into plates
 Produces liquids from certain blocks
 
 ### Charger
-> Coming in 1.14.4-2.2.6  
-
 Charges items with energy capability
 
 ### Glowstone Generator
@@ -54,7 +52,5 @@ Can transfer forge energy between blocks.
 Connections are configurable with the hammer.
 
 ### Fluid Pipe
-> Coming in 1.14.4-2.2.6  
-
 Can transfer fluids between blocks.  
 Connections are configurable with the hammer.
